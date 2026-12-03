@@ -20,5 +20,3 @@ OpenRetina is at its founding stage. The first camera has not yet been examined;
 If this sounds like the kind of problem you would enjoy investigating, I'd like to hear from you. What would you be curious to understand, test or build?
 
 **Understand it. Reconstruct it. Make it better.**
-
-[Publish with the verified repository URL after creation; remove this note.]
