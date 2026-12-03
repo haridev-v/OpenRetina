@@ -1,0 +1,11 @@
+id,subsystem,requirement,basis,verification,acceptance,status
+REQ-001,RF/SH,Film protected during viewing and cocking,S02 S04,optical leakage and sequence test,no unintended exposure under defined test; threshold TBD,proposed
+REQ-002,CK/RF/SH,Exposure only after required light path clear,S02 S04,event ordering sensor/video,"guards validated, no interference; margins TBD",proposed
+REQ-003,FT,Advance/rewind smoothly without damaging film,S01,test film and force trace,factory instructions + baseline; numeric envelope TBD,proposed
+REQ-004,SH,Exposure timing repeatable and consistent with settings,S01 p11,calibrated photodiode and reference,verify original total-time method before applying limits; effective-time criterion TBD,proposed
+REQ-005,AP,Diaphragm opens for viewing and stops down to selected setting,S01 p11,aperture image and sequence,"travel, aperture accuracy criterion TBD",proposed
+REQ-006,OP,Lens retention and film/screen focus alignment maintained,S01,"fit, focus target and film",verified manual method; numeric tolerances TBD,proposed
+REQ-007,ME,Indication reproducible across light and settings,S01 pp7-9,reference meter and setting sweep,calibration error and repeatability TBD,proposed
+REQ-008,CK,Replacement does not shift unacceptable load into mating mechanisms,design requirement,"force curve, contact analysis, overload assessment",no degraded safety margin vs healthy baseline; quantified criteria TBD,proposed
+REQ-009,ALL,Replacement geometry and material traceable and reproducible,project framework,independent manufacturing review and inspection,"source files, inspection and limits available",proposed
+REQ-010,ALL,Improvements preferably reversible and originals preserved,constitution,installation/removal review,explicitly document any irreversible alteration and owner consent,proposed
