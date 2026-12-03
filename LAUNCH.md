@@ -1,10 +1,21 @@
-# Launch checklist — not yet executed
+# Launch readiness — 3 December 2026
 
-1. Review and adopt proposed licensing, rights-holder permissions and working name; check trademarks and repository name availability. Add canonical licence texts and clear file-level notices. This is a draft distribution, not a live public repo.
-2. Create a GitHub organisation/repository (or equivalent), enable Issues and Discussions, initialise default branch, enable 2FA, prevent destructive changes, set reviewed-PR policy proportionately and create backups. At bootstrap disclose sole-admin limitation; appoint independent stewards promptly through the mechanism. Never invent a reporting contact; establish private conduct channel before public recruitment.
-3. Publish README, Preamble, Constitution, operating mechanisms, contribution and engineering standards, source register, backlog and tests. Invite challenges from day one, without foregrounding governance in the engineering pitch. The working constitution applies provisionally; ratification follows the documented process.
-4. Seed discussions B01–B06 from backlog; do not mass-create dozens of empty issues. Invite camera specialists, machinists, optical engineers, open hardware and local engineering communities. Ask permission before using or adapting their original material. No claim of affiliation, endorsement or existing team.
-5. When first camera arrives, record non-invasive condition and decide whether it is reference or repair specimen. Choose first engineering result based on real evidence.
-6. Ratify framework with founding participants; revisit administrative friction after 90 days. Before financial activity, satisfy economic readiness gates. Do not promise customers repairs before competence and test evidence.
+The repository is public. The founding framework is provisional, and the following gates remain explicit rather than implied by publication.
 
-The [pitch](outreach/PITCH.md) is ready to adapt with a real repository URL. [Short pitch](outreach/SHORT_PITCH.md) suits forums and [expert invitation](outreach/EXPERT_INVITATION.md) suits individual outreach. Do not post all governance documents as the recruitment message; they are accessible to participants as foundational terms.
+| Item | Status |
+|---|---|
+| Public repository and initial documents | Published |
+| Founding constitution and mechanisms | Provisional; no collective ratification |
+| Engineering-led README and quick start | Published in v0.2 |
+| Licence selection and rights-holder approval | Pending; see [licensing policy](LICENSES/README.md) |
+| Two independent conduct contacts and external escalation | Pending; see [Conduct](CODE_OF_CONDUCT.md) |
+| Fiscal host/legal entity and financial custody | Pending; no shared funds or paid work |
+| Name and trademark clearance | Pending; unrelated neural toolkit with same name identified |
+| Physical specimen intake and diagnostic calibration | Pending; no qualified hardware or instrument |
+| Repository settings, backup and independent stewardship | Verify and configure as capacity permits |
+
+Public questions and discussion may begin now; no substantive external material requiring a licence grant is incorporated before the licensing gate. Do not promise independent reporting or adjudication before the conduct gate. Do not accept deposits, donations or customer work before the relevant financial and competence gates.
+
+Engineering priorities: choose a small task from the [backlog](research/BACKLOG.md), follow the [shutter validation plan](research/SHUTTER_VALIDATION.md), and inspect the first camera without unnecessary teardown. Do not mass-create empty issues or claim a recruited team. Invite critique and independent approaches.
+
+The [pitch](outreach/PITCH.md), [short pitch](outreach/SHORT_PITCH.md) and [expert invitation](outreach/EXPERT_INVITATION.md) can be adapted for outreach. Use the actual project status and disclose the licensing and conduct limitations; do not imply a qualified product, affiliation, or completed community ratification.

@@ -1,6 +1,6 @@
 # Economic framework
 
-Knowledge remains free. Charge for diagnosis, labour, fabrication, test evidence, inventory, warranty, training and service. Other repairers may use the same published designs. The project is not yet a business; do not take deposits or customer cameras.
+Knowledge remains free. Charge for diagnosis, labour, fabrication, test evidence, inventory, warranty, training and service. Other repairers may use the same published designs. The project is not yet a business; do not take deposits, customer cameras, donations or pooled funds. Before any shared money is accepted, document a lawful fiscal host or legal entity, named accountable custodian, ownership of funds and assets, accounting and closure arrangements, and independent approvals; community ratification alone cannot create legal capacity.
 
 ## Staged model
 

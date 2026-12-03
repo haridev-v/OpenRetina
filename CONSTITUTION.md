@@ -1,6 +1,6 @@
 # Constitution of OpenRetina
 
-Version 0.1 · Founding draft · 1 December 2026
+Version 0.2 · Founding draft · 3 December 2026 (not collectively ratified)
 
 Read with the [Preamble](PREAMBLE.md). The operating rules are in [Mechanisms](governance/MECHANISMS.md). This is a community constitution, not an incorporation document or a substitute for legal obligations.
 
@@ -18,7 +18,7 @@ Participation is voluntary. People may move between disciplines, work on alterna
 
 Original project designs, editable sources, methods, research data, findings (including failures), reasoning and manufacturing knowledge shall be made freely accessible under appropriate open licences permitting study, modification, reproduction and commercial use. No assignment of copyright to the founder is required. Contributors must have the right to share what they submit. Third-party intellectual property and privacy shall be respected. Exceptions must be specific, justified, reviewable and not a means to suppress inconvenient technical conclusions. The community shall decline work requiring permanent secrecy over core project findings.
 
-Published open licences cannot be withdrawn retroactively from compliant recipients by constitutional amendment. Anyone may fork or independently use published work subject to its licence, without permission from OpenRetina. Project branding and claims of qualification must not mislead.
+Rights already granted under an adopted open licence are governed by that licence and applicable law; a constitutional amendment cannot override them. Publication alone is not a licence grant. Specific licence adoption and scope are recorded in the [licensing policy](LICENSES/README.md). Anyone may fork or independently use published work subject to its licence, without permission from OpenRetina. Project branding and claims of qualification must not mislead.
 
 ## 4. Authority and responsibility
 
@@ -44,7 +44,7 @@ Critical knowledge, work records, credentials recovery and infrastructure shall 
 
 ## 9. Conduct and protection
 
-Rigorous criticism of ideas, evidence, decisions and conduct is welcome. Harassment, discrimination, intimidation, falsification, retaliation, doxxing, and misuse of property or funds are not. Good-faith error is not misconduct. Restrictions on participation shall be proportionate, explained, time-bounded where appropriate and appealable independently. Immediate protective action may be necessary; private reporting must be available and sensitive records protected. See [Code of Conduct](CODE_OF_CONDUCT.md).
+Rigorous criticism of ideas, evidence, decisions and conduct is welcome. Harassment, discrimination, intimidation, falsification, retaliation, doxxing, and misuse of property or funds are not. Good-faith error is not misconduct. Restrictions on participation shall be proportionate, explained, time-bounded where appropriate and appealable independently. Immediate protective action may be necessary; private reporting must be available and sensitive records protected. During bootstrap the lack of independent contacts and private adjudication shall be expressly disclosed; formal ratification and paid collaboration shall wait until the conduct readiness gate is met. See [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## 10. Amendment and redesign
 

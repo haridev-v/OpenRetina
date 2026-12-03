@@ -25,4 +25,8 @@ All tasks are open and unassigned. Estimates are for a first useful contribution
 | B19 | Improve terminology or translation for German archival research | 30–90 min | No | Glossary, source link |
 | B20 | Identify qualified independent repair or manufacturing partners | 1–3 h | No | Consent-based outreach and capability needs |
 
-First integration milestone: link specimen, requirement, interface and test data for one small subsystem. No assigned deadline or compulsory status report. Use [roadmap](ROADMAP.md) for dependency order, not individual performance targets.
+| B21 | Derive a minimal shutter motion model and identify observable parameters | 2–5 h | No initially | Equations, parameter provenance, sensitivity plan |
+| B22 | Design independent blade-motion observation and calibration procedure | 2–5 h | No initially | Optical geometry, timebase and uncertainty plan |
+| B23 | Design model verification and held-out validation cases | 2–5 h | No initially | Benchmark and predeclared acceptance plan |
+
+First integration milestone: follow [shutter validation](SHUTTER_VALIDATION.md) to link specimen, requirement, interface, model and test data for one small subsystem. No assigned deadline or compulsory status report. Use [roadmap](ROADMAP.md) for dependency order, not individual performance targets.

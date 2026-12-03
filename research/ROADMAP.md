@@ -4,8 +4,9 @@ Planning scenarios only, not promised schedules. Volunteer availability, procure
 
 | Stage | Calendar hypothesis | Evidence for completion |
 |---|---|---|
-| Foundation | 0–4 weeks | Founding draft public after release gates; open backlog; source register; initial non-invasive specimen record when available |
+| Foundation | 0–4 weeks | Public founding draft; licence and conduct readiness gates still open; backlog, source register and initial non-invasive specimen record when available |
 | First diagnostic tool | 1–3 months | Shutter tester built and cross-checked, raw trace data and reproducible analysis |
+| First coupled shutter model | Conditional on measurement access | Verified motion model and optical forward model, independently observed motion and held-out waveform validation; see [validation programme](SHUTTER_VALIDATION.md) |
 | First reconstruction | 2–6 months | One well-defined component with reference measurements, CAD, DFM and prototype |
 | First qualified replacement | 4–12 months | Fit, system timing, inspection and independent verification; limitations explicit |
 | Integrated subsystem | 6–18 months | Validated event/force model, interfaces and selected replacements |
