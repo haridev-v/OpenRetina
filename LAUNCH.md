@@ -1,0 +1,10 @@
+# Launch checklist — not yet executed
+
+1. Review and adopt proposed licensing, rights-holder permissions and working name; check trademarks and repository name availability. Add canonical licence texts and clear file-level notices. This is a draft distribution, not a live public repo.
+2. Create a GitHub organisation/repository (or equivalent), enable Issues and Discussions, initialise default branch, enable 2FA, prevent destructive changes, set reviewed-PR policy proportionately and create backups. At bootstrap disclose sole-admin limitation; appoint independent stewards promptly through the mechanism. Never invent a reporting contact; establish private conduct channel before public recruitment.
+3. Publish README, Preamble, Constitution, operating mechanisms, contribution and engineering standards, source register, backlog and tests. Invite challenges from day one, without foregrounding governance in the engineering pitch. The working constitution applies provisionally; ratification follows the documented process.
+4. Seed discussions B01–B06 from backlog; do not mass-create dozens of empty issues. Invite camera specialists, machinists, optical engineers, open hardware and local engineering communities. Ask permission before using or adapting their original material. No claim of affiliation, endorsement or existing team.
+5. When first camera arrives, record non-invasive condition and decide whether it is reference or repair specimen. Choose first engineering result based on real evidence.
+6. Ratify framework with founding participants; revisit administrative friction after 90 days. Before financial activity, satisfy economic readiness gates. Do not promise customers repairs before competence and test evidence.
+
+The [pitch](outreach/PITCH.md) is ready to adapt with a real repository URL. [Short pitch](outreach/SHORT_PITCH.md) suits forums and [expert invitation](outreach/EXPERT_INVITATION.md) suits individual outreach. Do not post all governance documents as the recruitment message; they are accessible to participants as foundational terms.

@@ -1,0 +1,5 @@
+# Conduct
+
+Critique the reasoning, evidence, design, process or conduct directly. Do not attack a person's dignity or deny participation because of their title, background, education or unfamiliarity with a subject. Ask questions without fear; explain constraints to newcomers without condescension. Disagreement and honest errors are not violations. Harassment, discrimination, threats, intimidation, retaliation, deliberate falsification and publishing private information without consent are unacceptable.
+
+Use [mechanism 6](governance/MECHANISMS.md) for conduct concerns. A private report need not be raised in public or approved by anyone else. At launch, establish at least two independent reporting contacts, with an outside escalation option; do not invent addresses or promise confidentiality beyond the ability to protect it. Immediate safety takes priority. Do not use this process to settle legitimate technical disputes. The accused person, including a founder or administrator, cannot decide their own case. Respect privacy and legal requirements.
