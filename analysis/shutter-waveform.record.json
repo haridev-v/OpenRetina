@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1",
+  "id": "method:shutter-waveform",
+  "revision": 1,
+  "kind": "method",
+  "title": "Shutter waveform analysis",
+  "status": "draft",
+  "summary": "Existing normalized transmission analysis, synthetic verification only.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [],
+  "artifacts": [
+    {
+      "path": "tools/shutter_trace.py",
+      "role": "source",
+      "description": "Python analyser"
+    },
+    {
+      "path": "tests/test_shutter_trace.py",
+      "role": "test",
+      "description": "Synthetic tests"
+    },
+    {
+      "path": "data/synthetic_shutter.csv",
+      "role": "synthetic-data",
+      "description": "Not measured camera data"
+    }
+  ],
+  "extensions": {}
+}

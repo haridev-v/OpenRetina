@@ -1,0 +1,63 @@
+{
+  "schema_version": "0.1",
+  "id": "product:kodak.retina.reflex-iii",
+  "revision": 1,
+  "kind": "product",
+  "title": "Kodak Retina Reflex III",
+  "status": "draft",
+  "summary": "Type 041; no inspected specimen.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [
+    {
+      "statement": "Desk research identifies a leaf-shutter reflex architecture.",
+      "evidence_class": "A",
+      "sources": [
+        {
+          "locator": "research/SOURCES.md",
+          "detail": "S01–S04; production geometry unverified"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "relation": "investigates",
+      "target": {
+        "id": "mechanism:leaf-shutter",
+        "revision": 1
+      },
+      "assertion": "Study blade motion and transmission.",
+      "scope": "Proposed",
+      "evidence_class": "H",
+      "sources": []
+    },
+    {
+      "relation": "uses",
+      "target": {
+        "id": "method:shutter-waveform",
+        "revision": 1
+      },
+      "assertion": "Proposed analysis method.",
+      "scope": "Synthetic and future measurements",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "cameras/kodak/retina/reflex-iii/architecture.md",
+      "role": "architecture",
+      "description": "Provisional functional description"
+    },
+    {
+      "path": "cameras/kodak/retina/reflex-iii/parts.csv",
+      "role": "register",
+      "description": "Seed local IDs, not factory BOM"
+    }
+  ],
+  "extensions": {}
+}

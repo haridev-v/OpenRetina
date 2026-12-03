@@ -6,7 +6,7 @@ The repository is public. The founding framework is provisional, and the followi
 |---|---|
 | Public repository and initial documents | Published |
 | Founding constitution and mechanisms | Provisional; no collective ratification |
-| Engineering-led README and quick start | Published in v0.2 |
+| Engineering-led README and quick start | Updated in v0.3; cross-product pilot review pending |
 | Licence selection and rights-holder approval | Pending; see [licensing policy](LICENSES/README.md) |
 | Two independent conduct contacts and external escalation | Pending; see [Conduct](CODE_OF_CONDUCT.md) |
 | Fiscal host/legal entity and financial custody | Pending; no shared funds or paid work |

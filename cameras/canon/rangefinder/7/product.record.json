@@ -1,0 +1,24 @@
+{
+  "schema_version": "0.1",
+  "id": "product:canon.rangefinder.7",
+  "revision": 1,
+  "kind": "product",
+  "title": "Canon 7",
+  "status": "proposed",
+  "summary": "Candidate only; no team or specimen.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [
+    {
+      "statement": "Frameline diffuser and rangefinder mirror are investigation leads.",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "links": [],
+  "artifacts": [],
+  "extensions": {}
+}

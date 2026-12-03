@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1",
+  "id": "material_model:linear-torsion",
+  "revision": 1,
+  "kind": "material_model",
+  "title": "Ideal torsional element law",
+  "status": "proposed",
+  "summary": "T = k*(theta-theta0); element constitutive law, not a bulk material law or measured historical spring.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [
+    {
+      "statement": "Linear stiffness and no hysteresis.",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "links": [],
+  "artifacts": [],
+  "extensions": {
+    "input_units": {
+      "theta": "rad",
+      "theta0": "rad",
+      "k": "N*m/rad"
+    },
+    "output_units": {
+      "torque": "N*m",
+      "energy": "J"
+    },
+    "limits": "Ideal linear elastic regime"
+  }
+}

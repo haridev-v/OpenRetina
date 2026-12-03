@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1",
+  "id": "mechanism:escapement",
+  "revision": 1,
+  "kind": "mechanism",
+  "title": "Mechanical escapement",
+  "status": "proposed",
+  "summary": "Generic timing mechanism; implementations differ.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [],
+  "artifacts": [],
+  "extensions": {}
+}

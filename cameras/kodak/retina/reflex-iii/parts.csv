@@ -1,0 +1,9 @@
+project_id,subsystem,description,original_number,revision,quantity,evidence,status
+OR-041-CK-001,CK,Shutter cocking rack,,unverified,,S03,draft
+OR-041-CK-002,CK,Mating pinion / drive gear,,unverified,,S03 S04,draft
+OR-041-RF-001,RF,Capping plate assembly,,unverified,,S04,draft
+OR-041-RF-002,RF,Mirror mechanism,,unverified,,S04,draft
+OR-041-SH-001,SH,Leaf shutter assembly,,unverified,,S01 S04,draft
+OR-041-ME-001,ME,Meter transmission cord,,unverified,,S01 S03,draft
+OR-041-FT-001,FT,Advance shaft assembly,,unverified,,S01,draft
+OR-041-OP-001,OP,Retina Xenon 50mm f/1.9 assembly,,unverified,,S23,draft

@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3 founding draft — 2026-12-03
+
+- Multi-product architecture proposal with shared component, mechanism, material, analysis, manufacturing and experimental libraries.
+- Retina-specific research migrated; legacy links and code retained.
+- OR-ERS 0.1 JSON schema, seed records, integrity checker and synthetic reusable torsion example.
+- See [migration decision](standards/MIGRATION.md). Constitution and licensing/conduct gates unchanged.
+
+
 ## v0.2 founding draft — 2026-12-03
 
 - Engineering-led README and quick start; proposed coupled shutter dynamics and optical validation programme.

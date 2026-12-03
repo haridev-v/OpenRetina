@@ -1,53 +1,34 @@
-# OpenRetina — precision camera engineering
+# OpenRetina — collaborative precision camera engineering
 
 **Understand it. Reconstruct it. Make it better.**
 
-Can we keep a 1960s mechanical camera repairable indefinitely — and learn enough about its engineering to improve it?
+What if people reverse-engineering different cameras could build upon each other's work?
 
-OpenRetina is an independent, collaborative engineering initiative beginning with the Kodak Retina Reflex III (type 041, 1961–1964). Its leaf shutter, mirror, capping plate, diaphragm and film advance form a miniature mechanical control system. Reconstructing geometry is only the beginning: we want to understand the motion, load paths, timing, materials, tolerances and manufacturing decisions that make the system work.
+OpenRetina began with the Kodak Retina Reflex III. We now propose a shared engineering infrastructure for precision photographic instruments: independent product projects connected through common components, mechanisms, materials, manufacturing methods, numerical models and evidence. A contribution may be one measurement, a functional diagram, a material test or a general-purpose solver. Nobody needs to reconstruct an entire camera.
 
-## First engineering demonstrator: a measurable shutter model
+## Explore or contribute
 
-Develop an independently calibrated optical measurement rig and a mechanical model of blade motion. Predict optical transmission from that motion, compare it against measured waveforms, and investigate what the model gets wrong. Extend the model to the camera's mechanical sequencing when the evidence supports it.
+| Area | Purpose |
+|---|---|
+| [Cameras](cameras/README.md) | Product-specific records and investigations |
+| [Components](components/README.md) | Fasteners, washers, springs, gears, bearings and optics |
+| [Mechanisms](mechanisms/README.md) | Functional architecture, shutters and escapements |
+| [Materials](materials/README.md) | Material identities, properties and constitutive models |
+| [Analysis](analysis/README.md) | Reusable numerical tools and benchmarks |
+| [Manufacturing](manufacturing/README.md) | Process capability, inspection and remanufacturing |
+| [Experiments](experiments/README.md) | Calibration, measurement and validation methods |
+| [Standards](standards/README.md) | Interoperable identifiers, records, interfaces and evidence |
 
-- [Validation programme](research/SHUTTER_VALIDATION.md) — mechanical modelling, experiments, uncertainty and acceptance gates.
-- [Shutter waveform analyser](tools/README.md) — existing Python tool; synthetic data and unit tests, not a mechanical simulator or calibrated instrument.
-- [Functional architecture](engineering/architecture.md) — preliminary subsystem decomposition and interface questions.
-- [Open research problems](research/BACKLOG.md) — small, independent investigations and longer projects.
+[Getting started](GETTING_STARTED.md) · [Raise a question](https://github.com/haridev-v/OpenRetina/issues/new/choose)
 
-Run the existing synthetic demonstration from the repository root with Python 3.10 or newer:
-
-```sh
-python tools/shutter_trace.py data/synthetic_shutter.csv --dark 0.1 --open-reference 1.1
-python -m unittest discover -s tests -v
-```
-
-## Collaborate
-
-No camera, professional qualification, assignment or ongoing commitment is required. Ask a question, identify an overlooked constraint, share a repair observation, suggest a measurement method or propose a competing model. A question does not obligate its author to solve it.
-
-[Start with a small investigation](GETTING_STARTED.md) or [raise an issue](https://github.com/haridev-v/OpenRetina/issues/new/choose).
-
-Other research directions include reconstructing mechanical interfaces, reproducing obsolete components, investigating tribology and storage, developing test instruments, and comparing optics. Individual lenses can be characterised, but claims about an optical design or comparisons between designs require appropriately sampled, condition-controlled specimens. A generic modelling and documentation framework may eventually support other cameras; the Reflex III remains our first demonstrator.
+The [Retina Reflex III](cameras/kodak/retina/reflex-iii/README.md) remains the first reference implementation. Its proposed [shutter validation programme](cameras/kodak/retina/reflex-iii/research/SHUTTER_VALIDATION.md) couples mechanical dynamics with optical measurements. The existing [Python waveform analyser](tools/README.md) is tested synthetically, not a calibrated instrument or mechanical simulator.
 
 ## Current status
 
-**Founding draft v0.2 — 3 December 2026.** No physical camera has been inspected by this project. No replacement hardware is qualified. The first specimen is expected but not yet received. The architecture and experiments are proposed. The shutter-analysis software has synthetic tests, not instrument validation; the mechanical shutter model is not yet implemented. The constitution is provisional, not collectively ratified, and independent conduct contacts have not yet been appointed. The repository is public; the proposed open licences have not yet been formally applied.
-
-## Reference material
-
-| Interest | Resource |
-|---|---|
-| Safe specimen intake and tests | [Verification](engineering/verification.md) |
-| Reverse engineering and manufacturing | [Remanufacturing](engineering/remanufacturing.md) |
-| Experiments and roadmap | [Experiments](research/experiments.md), [Roadmap](research/ROADMAP.md) |
-| Evidence and historical research | [Foundation study](research/FOUNDATION_STUDY.md), [Sources](research/SOURCES.md) |
-| Contributing and engineering review | [Contribution guide](CONTRIBUTING.md), [Engineering framework](engineering/FRAMEWORK.md) |
+**v0.3 — 3 December 2026.** Provisional interoperability architecture for collective review. Canon 7 and Exa 1A are candidate pilots, not committed teams. No physical specimen inspected by the Retina project, no replacement hardware qualified, no cross-product interchangeability established. Open licences and independent conduct contacts remain pending; the repository is public but not yet openly licensed.
 
 ## Shared foundation
 
-Ask freely. Challenge any decision. Share what you learn. Review consequential changes using evidence. Participate across disciplines. No permanent technical hierarchy or founder veto. Original knowledge is intended to remain freely accessible; paid services may sustain research, but commercial operations are not yet offered.
+Ask freely, challenge any decision, share what you learn. No permanent technical hierarchy or founder veto. The [Preamble](PREAMBLE.md), [Constitution](CONSTITUTION.md), [Operating mechanisms](governance/MECHANISMS.md) and [Conduct](CODE_OF_CONDUCT.md) remain unchanged. Expanded scope is a proposal subject to collective decision, not a ratified constitutional change. See [licensing readiness](LICENSES/README.md) and [launch gates](LAUNCH.md). No commercial services or pooled funds during bootstrap.
 
-The [Preamble](PREAMBLE.md), [Constitution](CONSTITUTION.md), [Operating framework](governance/MECHANISMS.md) and [Conduct](CODE_OF_CONDUCT.md) establish provisional founding terms from day one. They exist to enable engineering, not to require approval for questions or independent investigation. See [licensing status](LICENSES/README.md) and [launch readiness](LAUNCH.md) for current constraints.
-
-OpenRetina is a working name for this precision-camera initiative, independent of Kodak, Schneider, Deckel and the unrelated [OpenRetina neural-modelling toolkit](https://open-retina.org/). No trademark clearance or affiliation is claimed.
+OpenRetina is a working name, independent of Kodak, Schneider, Deckel and the unrelated [neural-modelling toolkit](https://open-retina.org/). No trademark clearance claimed.

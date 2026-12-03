@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1",
+  "id": "product:ihagee.exa.1a",
+  "revision": 1,
+  "kind": "product",
+  "title": "Ihagee Exa 1A",
+  "status": "proposed",
+  "summary": "Candidate only; no verified geometry.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [],
+  "artifacts": [],
+  "extensions": {}
+}

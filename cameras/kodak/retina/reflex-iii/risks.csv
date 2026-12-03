@@ -1,0 +1,13 @@
+id,risk,effect,evidence_or_hypothesis,mitigation,status
+R-01,Downstream bind drives rack overload,secondary tooth failure,S03; root cause H,stop at resistance; load path diagnosis; fixture testing,open
+R-02,Wrong material/hardness or geometry,wear or transferred failure,H,mate characterisation and system test,open
+R-03,Incorrect spring/cap timing,"fogging, collision, no exposure",S02 S04,event guards and clearance validation,open
+R-04,Lubricant on blades,sticking/exposure failure,S01 p11,dry blades per manual; no uncontrolled oils,open
+R-05,Meter cord variation or misrouting,exposure error,S01 S03,routing and calibration; do not infer material,open
+R-06,Production revision mismatch,fit or functional failure,S03,identify early/late variants and test compatibility,open
+R-07,False precision from one worn specimen,bad manufacturing drawings,H,multi-specimen and uncertainty evidence,open
+R-08,Optical cement/coating damage during cleaning,irreversible optical damage,H,identify material; specialist methods; avoid unknown solvents,open
+R-09,Uncalibrated tester,false qualification,H,"reference, timebase and optical uncertainty",open
+R-10,Single owner/access or knowledge bottleneck,project loss,organisational H,"shared stewards, backups, independent reproduction",open
+R-11,Commercial pressure to conceal failure,loss of integrity,organisational H,"publish findings, independent review, separate authority",open
+R-12,Overly formal process,volunteer friction,organisational H,proportionate triggers; periodic review,open

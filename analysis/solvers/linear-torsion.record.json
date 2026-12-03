@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1",
+  "id": "solver:linear-torsion",
+  "revision": 1,
+  "kind": "solver",
+  "title": "Linear torsion evaluator",
+  "status": "draft",
+  "summary": "Reusable analytic example, not a dynamic solver.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [
+    {
+      "relation": "implements",
+      "target": {
+        "id": "material_model:linear-torsion",
+        "revision": 1
+      },
+      "assertion": "Ideal element equation.",
+      "scope": "Linear regime only",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "analysis/solvers/linear_torsion.py",
+      "role": "source",
+      "description": "Analytic evaluator"
+    },
+    {
+      "path": "tests/test_linear_torsion.py",
+      "role": "test",
+      "description": "Analytic checks"
+    }
+  ],
+  "extensions": {}
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1",
+  "id": "component_family:threaded-fastener",
+  "revision": 1,
+  "kind": "component_family",
+  "title": "Threaded fastener",
+  "status": "proposed",
+  "summary": "Thread, head, length, material, fit and application must be established.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [],
+  "artifacts": [],
+  "extensions": {}
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "0.1",
+  "id": "example:replace-me",
+  "revision": 1,
+  "kind": "example",
+  "title": "Template",
+  "status": "proposed",
+  "summary": "Replace with scope and evidence.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [
+    {
+      "statement": "An explicit hypothesis.",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "links": [],
+  "artifacts": [],
+  "extensions": {}
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1",
+  "id": "component_family:torsion-spring",
+  "revision": 1,
+  "kind": "component_family",
+  "title": "Torsion spring",
+  "status": "proposed",
+  "summary": "Geometry, rate, preload and limits require evidence.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [],
+  "artifacts": [],
+  "extensions": {}
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1",
+  "id": "component_family:bushing",
+  "revision": 1,
+  "kind": "component_family",
+  "title": "Bushing",
+  "status": "proposed",
+  "summary": "Fit, clearance, load and lubrication are application-specific.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [],
+  "artifacts": [],
+  "extensions": {}
+}

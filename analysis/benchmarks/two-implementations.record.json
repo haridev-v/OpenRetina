@@ -1,0 +1,53 @@
+{
+  "schema_version": "0.1",
+  "id": "example:two-implementations",
+  "revision": 1,
+  "kind": "example",
+  "title": "Two synthetic implementations",
+  "status": "draft",
+  "summary": "Same solver, different hypothetical parameters; not actual camera data.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [
+    {
+      "statement": "Two independent model parameters can reuse a common implementation.",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "links": [
+    {
+      "relation": "uses",
+      "target": {
+        "id": "solver:linear-torsion",
+        "revision": 1
+      },
+      "assertion": "Both synthetic cases use the same evaluator.",
+      "scope": "Demonstration only",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "artifacts": [],
+  "extensions": {
+    "cases": [
+      {
+        "theta": 0.5,
+        "theta0": 0,
+        "k": 2,
+        "torque": 1,
+        "energy": 0.25
+      },
+      {
+        "theta": 0.5,
+        "theta0": 0,
+        "k": 4,
+        "torque": 2,
+        "energy": 0.5
+      }
+    ]
+  }
+}

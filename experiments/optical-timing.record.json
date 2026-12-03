@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1",
+  "id": "method:optical-timing",
+  "revision": 1,
+  "kind": "method",
+  "title": "Optical timing protocol",
+  "status": "proposed",
+  "summary": "Requires calibration and uncertainty evaluation.",
+  "rights": {
+    "status": "pending",
+    "expression": null,
+    "note": "Public founding draft; see LICENSES/README.md. No grant implied."
+  },
+  "claims": [],
+  "links": [
+    {
+      "relation": "uses",
+      "target": {
+        "id": "method:shutter-waveform",
+        "revision": 1
+      },
+      "assertion": "Potential pulse analysis.",
+      "scope": "Valid optical geometry and signal required",
+      "evidence_class": "H",
+      "sources": []
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "cameras/kodak/retina/reflex-iii/research/SHUTTER_VALIDATION.md",
+      "role": "protocol",
+      "description": "First proposed application"
+    }
+  ],
+  "extensions": {}
+}
